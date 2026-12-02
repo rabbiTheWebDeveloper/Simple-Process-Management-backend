@@ -39,7 +39,7 @@
     "pino": "^8.14.1",
     "pino-pretty": "^10.0.0",
     "ts-node-dev": "^2.0.0",
-    "zod": "^3.22.4"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/hpp": "^0.2.4",
