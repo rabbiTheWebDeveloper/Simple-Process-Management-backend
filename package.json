@@ -43,7 +43,7 @@
   },
   "devDependencies": {
     "@types/hpp": "^0.2.4",
-    "pre-commit": "^1.2.2",
+    "pre-commit": "^2.0.0",
     "rimraf": "^5.0.1",
     "typescript": "^5.0.4"
   },
